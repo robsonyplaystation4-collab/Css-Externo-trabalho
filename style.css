@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #efefef;
+}
+
+.topo {
+  background: #b10617;
+  height: 120px;
+  display: grid;
+  grid-template-columns: 80px 1fr 220px;
+  align-items: center;
+}
+
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 50px;
+}
+
+.titulo {
+  text-align: center;
+}
+
+.titulo h1 {
+  color: white;
+  font-size: 22px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.bloco {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.bloco h2 {
+  text-align: center;
+  color: #2e9b71;
+  font-size: 22px;
+}
+
+.bloco p {
+  font-size: 16px;
+  text-align: justify;
+}
+
+.img-principal {
+  display: block;
+  width: 500px;
+  margin: 20px auto;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #b10617;
+  color: white;
+}
+
+.foto {
+  display: block;
+  width: 400px;
+  margin: 10px auto;
+}
+
+footer {
+  background: #b10617;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
